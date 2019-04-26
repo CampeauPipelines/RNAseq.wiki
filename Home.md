@@ -14,7 +14,7 @@ First, we need to align reads to a reference genome, then count how many reads c
 
 3. Copy the files to a Compute Canada server onto your scratch space (~/scratch). Cedar, Graham, or Beluga can be used. On Windows, WinSCP can be used to drag and drop files for transfer. 
 
-4. Connect onto Compute Canada into your scrtach space and copy the RNAseq pipeline using git:
+4. Connect onto Compute Canada into your scratch space and copy the RNAseq pipeline using git:
 ```
 git clone https://github.com/CampeauPipelines/RNAseq
 ```
@@ -32,7 +32,7 @@ You should now have count matrices for each of the samples.
 - Bad Quality RNA (should not happen with RNA QC before library preparation)
 
 
-2. Download the BAM files for your samples onto your computer and copy them onto a hard-drive. using [IGV](https://software.broadinstitute.org/software/igv/), look up the position of the mutation you are expecting and verify its presence.
+2. Download the new BAM files for your samples onto your computer and copy them onto a hard-drive. Using [IGV](https://software.broadinstitute.org/software/igv/), lookup the position of the mutation you are expecting and verify its presence. Opening a BAM file with IGV requires a BAM index file (.bai). If you do not have it, open IGV then go to _Tools>run IGV tools_. Select your BAM file and run the Index function. 
 
 
 ## III. Differential Gene Expression Analysis
