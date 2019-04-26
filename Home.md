@@ -26,7 +26,7 @@ You should now have count matrices for each of the samples.
 
 
 ## II. Quality Control
-1. Before doing anything, you need to make sure everything is correct for downstream analysis. The pipeline runs [RNASe-QC](https://software.broadinstitute.org/cancer/cga/rna-seqc), which gives you information on sequencing quality, and alignment metrics. Download the zipped metrics file onto your own computer, and unzip it. Then open the .html file and look at the stats. Alignment should be >90% of reads, and there shouldn't be too many duplicate reads, reads passing vendor QC, etc... If there is low alignment, possible problems could be:
+1. Before doing anything, you need to make sure everything is correct for downstream analysis. The pipeline runs [RNASe-QC](https://software.broadinstitute.org/cancer/cga/rna-seqc), which gives you information on sequencing quality, and alignment metrics. Download the zipped metrics file onto your own computer, and unzip it. Then open the .html file and look at the stats. Alignment should be >90% of reads, and there shouldn't be too many duplicate reads, reads not passing vendor QC, etc... If there is low alignment, possible problems could be:
 - Wrong reference genome (i.e. wrong species)
 - Contamination
 - Bad Quality RNA (should not happen with RNA QC before library preparation)
